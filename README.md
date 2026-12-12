@@ -1,5 +1,5 @@
 <h1>Hi there  <img src="gif/bee.gif" width="40" height="40"></h1>
-I prefer developing applications with React using Typescript.
+Founder of the SKUF methodology. I prefer developing software while lying in bed.
 
 <h1>Important repositories <img src="gif/minecraftchestop.GIF" width="40" height="40"></h1>
 
